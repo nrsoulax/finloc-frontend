@@ -1,0 +1,17 @@
+{
+  "dashboard": "Tableau de bord",
+  "userManagement": "Gestion des utilisateurs",
+  "staffMembers": "Membres du personnel",
+  "rolesPermissions": "Rôles et permissions",
+  "addRole": "Ajouter un rôle",
+  "notifications": "Notifications",
+  "myAccount": "Mon compte",
+  "signProfile": "Profil de signature",
+  "lienSummaryHistory": "Historique du résumé de privilège",
+  "french": "Français",
+  "generatedWaiver": "Renonciation générée",
+  "editWaiver": "Modifier la renonciation",
+  "auditLogsLienSummary": "Journaux d'audit - Résumé de privilège",
+  "lienSummaryDetails": "Détails du résumé de privilège",
+  "lienSummaryEdit": "Modifier le résumé de privilège"
+} 

@@ -1,0 +1,17 @@
+{
+  "dashboard": "Dashboard",
+  "userManagement": "User Management",
+  "staffMembers": "Staff Members",
+  "rolesPermissions": "Roles & Permissions",
+  "addRole": "Add Role",
+  "notifications": "Notifications",
+  "myAccount": "My Account",
+  "signProfile": "Sign Profile",
+  "lienSummaryHistory": "Lien Summary History",
+  "french": "French",
+  "generatedWaiver": "Generated Waiver",
+  "editWaiver": "Edit Waiver",
+  "auditLogsLienSummary": "Audit Logs - Lien Summary",
+  "lienSummaryDetails": "Lien Summary Details",
+  "lienSummaryEdit": "Lien Summary Edit"
+} 
